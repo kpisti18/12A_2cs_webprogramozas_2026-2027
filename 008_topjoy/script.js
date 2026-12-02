@@ -423,4 +423,17 @@ const messages = [
     "VIDÁMSÁG! :)",
     "VIDD VÉGIG AZ ÖTLETEIDET!",
     "VIGYÉL EGY JÓ HÍRT!",
-];
+]
+
+const messageBox = document.querySelector('#messageBox')
+const messageButton = document.querySelector('#messageButton')
+//console.log(messageBox.textContent, messageButton)
+
+messageButton.addEventListener('click', ujUzenet)
+
+function ujUzenet() {
+    //console.log('ráklikkeltél a gombra')
+    const veletlen = Math.floor(Math.random() * messages.length)
+    //console.log(veletlen)
+    messageBox.textContent = messages[veletlen]
+}
